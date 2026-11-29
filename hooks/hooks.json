@@ -1,0 +1,16 @@
+{
+  "description": "Reminds Claude to load DeNasty project memory at session start and to save settled decisions.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'DeNasty memory is installed. Before planning, call the denasty project_brief (or recall) tool for this project (the repository folder name). When a decision, convention or open task is settled during this session, save it with remember (one short fact, never secrets).'"
+          }
+        ]
+      }
+    ]
+  }
+}

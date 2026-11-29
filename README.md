@@ -23,6 +23,7 @@ What you get:
 - a skill `denasty-memory` that tells Claude to recall at the start of work and remember after
   decisions, and never to store secrets;
 - commands `/denasty:recall [words]` and `/denasty:brief [project]`.
+- a `SessionStart` hook that only prints one reminder line into the session context (use `project_brief` or `recall` before planning, `remember` for settled decisions, never secrets). It runs `echo` with fixed text, reads no files or credentials and sends nothing anywhere; the only network traffic is the MCP server above.
 
 Without the plugin, one line does the server part: `claude mcp add --transport http denasty https://denasty.me/v1/mcp`.
 
