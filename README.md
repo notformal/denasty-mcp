@@ -1,5 +1,7 @@
 # DeNasty plugin for Claude Code
 
+[![DeNasty Memory MCP connector](https://glama.ai/mcp/connectors/me.denasty/memory/badges/score.svg)](https://glama.ai/mcp/connectors/me.denasty/memory)
+
 Gives Claude Code the DeNasty project memory: it recalls decisions and conventions when you start
 work and remembers new ones, and the same memory is available in Cursor, VS Code, Codex CLI and
 other tools you connect to your DeNasty account.
