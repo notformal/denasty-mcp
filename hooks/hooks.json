@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo 'DeNasty memory is installed. Before planning, call the denasty project_brief (or recall) tool for this project (the repository folder name). When a decision, convention or open task is settled during this session, save it with remember (one short fact, never secrets).'"
+            "command": "echo 'DeNasty memory is installed. Before planning, call the denasty project_brief (or recall) tool for this project (the repository folder name). When a decision, convention or open task is settled during this session, save it with remember (one short fact, never secrets). If the user did not ask you to save it, pass proposed: true so it waits for their approval in DeNasty.'"
           }
         ]
       }

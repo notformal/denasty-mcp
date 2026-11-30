@@ -26,6 +26,9 @@ Call `remember` when something durable is settled, not for every step:
 - `title`: under 80 characters, specific. `body`: 1 to 4 sentences, self-contained, in the
   language of the project.
 - One fact per memory. Check with `recall` first and skip it if it is already stored.
+- If the user asked you to save it, save it directly. If it is your own suggestion, pass
+  `proposed: true`: it waits in the user's DeNasty inbox (denasty.me/projects) and is not
+  recalled until they approve it.
 
 ## Never store
 
